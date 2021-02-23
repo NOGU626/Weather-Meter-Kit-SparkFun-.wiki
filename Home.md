@@ -1,5 +1,8 @@
 Welcome to the Weather-Meter-Kit-SparkFun- wiki!
 
+## Rapberry Piで扱うための説明サイト
+[Rapberry piサイト](https://projects.raspberrypi.org/en/projects/build-your-own-weather-station)
+
 ## 商品紹介サイト
 
 [観測装置本体の製品サイト](https://www.switch-science.com/catalog/6221/)
